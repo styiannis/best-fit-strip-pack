@@ -1,6 +1,6 @@
 {
   "name": "best-fit-strip-pack",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Online best-fit strip packing for TypeScript: each rectangle is placed once, as it arrives, and only the skyline of the packing is kept.",
   "keywords": [
     "strip-packing",
@@ -68,20 +68,20 @@
     "verify": "npm run check-types && npm run lint && npm run build && npm run check-declared-paths && npm run check-dist-loads"
   },
   "dependencies": {
-    "abstract-linked-lists": "^1.2.0",
-    "addressable-binary-heaps": "^1.2.0"
+    "abstract-linked-lists": "^1.2.2",
+    "addressable-binary-heaps": "^1.3.1"
   },
   "devDependencies": {
-    "@rollup/plugin-node-resolve": "^16.0.3",
-    "@rollup/plugin-typescript": "^12.3.0",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@rollup/plugin-typescript": "^12.4.0",
     "@types/jest": "^30.0.0",
     "jest": "^30.5.2",
-    "oxlint": "^1.86.0",
-    "prettier": "^3.9.8",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
     "rollup": "^4.64.0",
     "rollup-plugin-dts": "^6.5.1",
-    "ts-jest": "^29.4.12",
-    "tslib": "^2.8.1",
+    "ts-jest": "^29.4.15",
+    "tslib": "^2.9.1",
     "typedoc": "^0.28.20",
     "typescript": "^5.9.3"
   },
